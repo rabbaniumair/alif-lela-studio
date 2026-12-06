@@ -78,7 +78,11 @@ def to_vertical(img):
 
 def cloudflare_image(prompt, seed):
     import requests
-    acc, tok = os.environ["CF_ACCOUNT_ID"], os.environ["CF_API_TOKEN"]
+    acc, tok = os.environ.get("CF_ACCOUNT_ID", ""), os.environ.get("CF_API_TOKEN", "")
+    if not acc or not tok:
+        log("ERROR: Cloudflare keys missing. Add CF_ACCOUNT_ID and CF_API_TOKEN as repository "
+            "secrets, or run with Test mode ticked.")
+        sys.exit(1)
     url = f"https://api.cloudflare.com/client/v4/accounts/{acc}/ai/run/{CF_MODEL}"
     for attempt in range(4):
         r = requests.post(url, headers={"Authorization": f"Bearer {tok}"},

@@ -12,6 +12,9 @@ on:
         type: boolean
         default: false
 
+permissions:
+  contents: write
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -55,3 +58,18 @@ jobs:
             out/*/*_English.mp4
             out/*/*_Urdu_audio.wav
             out/*/images/*.jpg
+
+      - name: Publish to review branch
+        run: |
+          rm -rf /tmp/review && mkdir -p /tmp/review
+          for d in out/*/; do
+            id=$(basename "$d")
+            mkdir -p "/tmp/review/$id/images"
+            cp "$d"/*_English.mp4 "$d"/*_Urdu_audio.wav "/tmp/review/$id/"
+            cp "$d"/images/*.jpg "/tmp/review/$id/images/"
+          done
+          cd /tmp/review
+          git init -q -b review
+          git add .
+          git -c user.name="studio-bot" -c user.email="studio-bot@users.noreply.github.com" commit -qm "Review build ${{ github.run_number }}: ${{ inputs.episode }}"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" review
