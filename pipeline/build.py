@@ -93,6 +93,23 @@ def draw_centered(d, y, text, kind, size, fill, spacing=14, max_w=W * 0.80):
     return y
 
 
+def captioned(src, text, dst):
+    """Burn a short caption (e.g. 'UPLOAD COMPLETE') into the lower middle of an image."""
+    img = Image.open(src).convert("RGBA")
+    layer = Image.new("RGBA", img.size, (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    f = None
+    for p in ("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",):
+        if Path(p).exists():
+            f = ImageFont.truetype(p, 54)
+    f = f or font("title", 54)
+    w = d.textlength(text, font=f)
+    x, y = (W - w) / 2, H * 0.70
+    d.rounded_rectangle([x - 40, y - 26, x + w + 40, y + 54 + 26], radius=26, fill=(0, 0, 0, 170))
+    d.text((x, y), text, font=f, fill=(255, 255, 255, 255))
+    Image.alpha_composite(img, layer).convert("RGB").save(dst, quality=95)
+
+
 def text_card(text, dst):
     img = Image.new("RGB", (W, H), (6, 6, 8))
     d = ImageDraw.Draw(img)
@@ -299,6 +316,13 @@ SFX = {
     "heartbeat": "aevalsrc='0.9*sin(2*PI*52*t)*(exp(-28*mod(t,1.1))+0.7*exp(-28*(mod(t,1.1)-0.27))"
                  "*gte(mod(t,1.1),0.27))':d=2.3,lowpass=f=180",
     "tick": "aevalsrc='0.35*sin(2*PI*1800*t)*exp(-180*mod(t,0.3))':d=1.8",
+    "screech": "anoisesrc=color=white:d=1.3:a=0.6,bandpass=f=2600:width_type=h:w=900,"
+               "vibrato=f=9:d=0.4,afade=t=in:d=0.08,afade=t=out:st=1.0:d=0.3",
+    "impact": "aevalsrc='0.95*sin(2*PI*38*t)*exp(-6*t)':d=1.2[a];"
+              "anoisesrc=color=brown:d=0.35:a=0.9,lowpass=f=900,afade=t=out:d=0.35[b];"
+              "[a][b]amix=inputs=2:normalize=0",
+    "rain": "anoisesrc=color=pink:d=4:a=0.35,highpass=f=500,lowpass=f=7000,"
+            "afade=t=in:d=0.4,afade=t=out:st=3.4:d=0.6",
 }
 
 
@@ -306,7 +330,10 @@ def make_sfx(work):
     for name, src in SFX.items():
         out = work / "sfx" / f"{name}.wav"
         if not out.exists():
-            run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", src, "-ar", "48000", "-ac", "2", out])
+            if ";" in src:
+                run(["ffmpeg", "-y", "-v", "error", "-filter_complex", src, "-ar", "48000", "-ac", "2", out])
+            else:
+                run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", src, "-ar", "48000", "-ac", "2", out])
 
 
 def make_music(work, total):
@@ -328,7 +355,8 @@ def mix_audio(ep, work, lang, starts, total, music, dst):
         if shot.get("speaker") and v.exists():
             cues.append((v, st + LEAD, 1.7))
         for s in shot.get("sfx", []):
-            cues.append((work / "sfx" / f"{s}.wav", max(0, st - (0.35 if s == "whoosh" else 0)), 0.9))
+            vol = {"rain": 0.45, "tick": 0.6}.get(s, 0.9)
+            cues.append((work / "sfx" / f"{s}.wav", max(0, st - (0.35 if s == "whoosh" else 0)), vol))
         for path, at, vol in cues:
             ms = int(at * 1000)
             ins += ["-i", path]
@@ -377,7 +405,12 @@ def make_video(ep, work, dst):
             title_card(ep, bg, card)
             clip(card, shot["len"], i, c, fade_in=True, still=True)
         else:
-            clip(work / "images" / f"{shot['n']:02d}.jpg", shot["len"], i, c, flash=shot.get("flash", False))
+            img = work / "images" / f"{shot['n']:02d}.jpg"
+            if shot.get("caption"):
+                cap = work / "images" / f"{shot['n']:02d}_caption.jpg"
+                captioned(img, shot["caption"], cap)
+                img = cap
+            clip(img, shot["len"], i, c, flash=shot.get("flash", False), still=bool(shot.get("caption")))
         log(f"clip   shot {shot['n']} {kind} {shot['len']:.1f}s")
         lines.append(f"file '{c.name}'")
     lst.write_text("\n".join(lines))
