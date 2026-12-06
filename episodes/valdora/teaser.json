@@ -146,7 +146,7 @@
     {
       "n": 5,
       "dur": 1.4,
-      "prompt": "view through a rain-streaked car windscreen, a young man in a red knitted scarf frozen on a pedestrian crossing, blinding headlights on him, motion blur",
+      "prompt": "wide view through a rain-streaked car windscreen at dusk, far ahead on a zebra crossing a young man in a red knitted scarf turns his head toward the glaring headlights, the crossing still several metres away, motion blur",
       "sfx": [
         "screech"
       ],
@@ -217,7 +217,7 @@
     },
     {
       "n": 14,
-      "prompt": "[Kelm] standing in front of the desk in the dim palace office, sweating, avoiding eye contact, holding a tablet",
+      "prompt": "[Kelm] standing in front of a desk in a dim palace office, pale and visibly afraid, eyes lowered to the floor, a bead of sweat on his temple, gripping a tablet with both hands",
       "speaker": "Kelm",
       "en": "Sir... it's everywhere.",
       "ur": "سر... یہ ہر جگہ پھیل چکی ہے۔"
