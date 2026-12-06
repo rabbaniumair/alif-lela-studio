@@ -2,230 +2,61 @@
   "id": "valdora_teaser",
   "series": "VALDORA: The Day Fear Ended",
   "title": "VALDORA — Official Teaser",
-  "style": "cinematic film still, vertical composition with the subject centered, photorealistic, fictional modern capital city, cold steel-blue grade with warm amber practical lights, 35mm anamorphic lens, shallow depth of field, plain unmarked surfaces",
+  "style": "cinematic film still from a political thriller, photorealistic, fictional modern capital city, cold steel-blue grade with warm amber practical lights, 35mm anamorphic lens, shallow depth of field, film grain, plain unmarked surfaces",
   "characters": {
-    "Varek": "man about 60, silver close-cropped hair, heavy brow, old scar on left jaw, black military uniform with gold epaulettes and a single crimson sash",
-    "Kelm": "man about 45, slicked-back black hair, clean-shaven, tailored charcoal suit, small gold pin on lapel, cold half-smile",
-    "Elias": "thin man in his 50s, short grey beard, round wire glasses, faded grey prison shirt",
-    "Noah": "young man of 19, curly brown hair, olive university jacket, red knitted scarf, canvas shoulder bag",
-    "Lena": "woman in her late 40s, dark hair in a loose bun, grey cardigan, reading glasses on a cord",
-    "Mara": "woman about 38, black hair tied back, white hospital coat, tired eyes, small silver pendant",
-    "Thale": "bald man in his late 50s, thick grey moustache, olive general's uniform heavy with medals"
+    "Varek": "a stern man about 60, silver close-cropped hair, heavy brow, old scar on his left jaw, black military uniform with gold epaulettes and a single crimson sash",
+    "Kelm": "a man about 45, slicked-back black hair, clean-shaven, tailored charcoal suit, small gold pin on his lapel, cold half-smile",
+    "Elias": "a thin man in his 50s, short grey beard, round wire glasses, faded grey prison shirt",
+    "Lena": "a woman in her late 40s, dark hair in a loose bun, grey cardigan",
+    "Mara": "a woman about 38, black hair tied back, white hospital coat, tired eyes, small silver pendant"
   },
   "voices": {
-    "Narrator": {
-      "en": [
-        "en-US-ChristopherNeural",
-        "-5%",
-        "+0Hz"
-      ],
-      "ur": [
-        "ur-PK-AsadNeural",
-        "+0%",
-        "+0Hz"
-      ]
-    },
-    "Varek": {
-      "en": [
-        "en-GB-RyanNeural",
-        "-12%",
-        "-12Hz"
-      ],
-      "ur": [
-        "ur-IN-SalmanNeural",
-        "-10%",
-        "-12Hz"
-      ]
-    },
-    "Kelm": {
-      "en": [
-        "en-GB-ThomasNeural",
-        "+0%",
-        "+0Hz"
-      ],
-      "ur": [
-        "ur-IN-SalmanNeural",
-        "+5%",
-        "+6Hz"
-      ]
-    },
-    "Elias": {
-      "en": [
-        "en-US-GuyNeural",
-        "-10%",
-        "+0Hz"
-      ],
-      "ur": [
-        "ur-PK-AsadNeural",
-        "-12%",
-        "-8Hz"
-      ]
-    },
-    "Noah": {
-      "en": [
-        "en-US-BrianNeural",
-        "+5%",
-        "+0Hz"
-      ],
-      "ur": [
-        "ur-PK-AsadNeural",
-        "+8%",
-        "+15Hz"
-      ]
-    },
-    "Lena": {
-      "en": [
-        "en-US-JennyNeural",
-        "+0%",
-        "+0Hz"
-      ],
-      "ur": [
-        "ur-IN-GulNeural",
-        "+0%",
-        "+0Hz"
-      ]
-    },
-    "Mara": {
-      "en": [
-        "en-GB-SoniaNeural",
-        "+0%",
-        "+0Hz"
-      ],
-      "ur": [
-        "ur-PK-UzmaNeural",
-        "+0%",
-        "+0Hz"
-      ]
-    },
-    "Anchor": {
-      "en": [
-        "en-US-AriaNeural",
-        "+0%",
-        "+0Hz"
-      ],
-      "ur": [
-        "ur-PK-UzmaNeural",
-        "+0%",
-        "+0Hz"
-      ]
-    },
-    "Crowd": {
-      "en": [
-        [
-          "en-US-GuyNeural",
-          "+5%",
-          "-5Hz"
-        ],
-        [
-          "en-US-BrianNeural",
-          "+8%",
-          "+4Hz"
-        ],
-        [
-          "en-US-JennyNeural",
-          "+5%",
-          "+0Hz"
-        ],
-        [
-          "en-GB-RyanNeural",
-          "+10%",
-          "-10Hz"
-        ]
-      ],
-      "ur": [
-        [
-          "ur-PK-AsadNeural",
-          "+5%",
-          "-5Hz"
-        ],
-        [
-          "ur-IN-SalmanNeural",
-          "+8%",
-          "+4Hz"
-        ],
-        [
-          "ur-PK-UzmaNeural",
-          "+5%",
-          "+0Hz"
-        ],
-        [
-          "ur-IN-GulNeural",
-          "+10%",
-          "-6Hz"
-        ]
-      ]
-    }
+    "Narrator": {"en": ["en-US-ChristopherNeural", "-8%", "-4Hz"], "ur": ["ur-PK-AsadNeural", "-6%", "-4Hz"]},
+    "Varek":    {"en": ["en-GB-RyanNeural", "-15%", "-14Hz"], "ur": ["ur-IN-SalmanNeural", "-12%", "-12Hz"]},
+    "Kelm":     {"en": ["en-GB-ThomasNeural", "-8%", "-2Hz"], "ur": ["ur-IN-SalmanNeural", "-4%", "+6Hz"]},
+    "Elias":    {"en": ["en-US-GuyNeural", "-14%", "-2Hz"], "ur": ["ur-PK-AsadNeural", "-14%", "-8Hz"]},
+    "Lena":     {"en": ["en-US-JennyNeural", "-10%", "-2Hz"], "ur": ["ur-IN-GulNeural", "-8%", "+0Hz"]},
+    "Mara":     {"en": ["en-GB-SoniaNeural", "-10%", "+0Hz"], "ur": ["ur-PK-UzmaNeural", "-8%", "+0Hz"]},
+    "Crowd":    {"en": [["en-US-GuyNeural", "+0%", "-5Hz"], ["en-US-BrianNeural", "+4%", "+4Hz"], ["en-US-JennyNeural", "+0%", "+0Hz"], ["en-GB-RyanNeural", "+6%", "-10Hz"], ["en-US-AriaNeural", "+3%", "+3Hz"]],
+                 "ur": [["ur-PK-AsadNeural", "+0%", "-5Hz"], ["ur-IN-SalmanNeural", "+4%", "+4Hz"], ["ur-PK-UzmaNeural", "+0%", "+0Hz"], ["ur-IN-GulNeural", "+6%", "-6Hz"], ["ur-PK-AsadNeural", "+8%", "+10Hz"]]}
   },
   "shots": [
-    {
-      "n": 1,
-      "dur": 8,
-      "prompt": "capital city at dawn in thick fog, a huge portrait banner of [Varek] hanging from a grey ministry building over a wide boulevard, rows of soldiers in black uniforms, citizens walking with heads down",
-      "speaker": "Narrator",
-      "en": "In Valdora, one man owned everything.",
-      "ur": "ویلڈورا میں ہر چیز ایک ہی شخص کی تھی۔"
-    },
-    {
-      "n": 2,
-      "dur": 8,
-      "prompt": "[Varek] standing on a stone balcony at night, floodlights lighting his face from below, looking down at the city with contempt",
-      "speaker": "Varek",
-      "en": "Fear is cheaper than bread.",
-      "ur": "خوف روٹی سے سستا ہے۔"
-    },
-    {
-      "n": 3,
-      "dur": 8,
-      "prompt": "a convoy of unbadged black government SUVs with no logos and blank license plates, flashing blue lights, tearing through a rainy city street at night, frightened people pressed back against the walls",
-      "speaker": "Narrator",
-      "en": "The courts. The army. The news.",
-      "ur": "عدالتیں۔ فوج۔ خبریں۔"
-    },
-    {
-      "n": 4,
-      "dur": 7,
-      "prompt": "close-up of a red knitted scarf lying on wet black asphalt, red taillights of cars speeding away in the blurred background, rain",
-      "speaker": "Narrator",
-      "en": "Until one ordinary afternoon...",
-      "ur": "یہاں تک کہ ایک عام سی دوپہر..."
-    },
-    {
-      "n": 5,
-      "dur": 8,
-      "prompt": "huge crowd at night seen from behind, thousands of phone flashlights raised in the air, red scarves on wrists and necks, a grey government building ahead",
-      "speaker": "Crowd",
-      "en": "Valdora belongs to its people!",
-      "ur": "ویلڈورا اپنے عوام کا ہے!"
-    },
-    {
-      "n": 6,
-      "dur": 8,
-      "prompt": "a thin grey-haired prisoner in a faded grey prison shirt, seen from directly behind so his face is not visible, standing at a small barred window in a narrow stone prison cell, moonlight falling through the bars",
-      "speaker": "Elias",
-      "en": "A dictator can imprison a man. Not a nation that has stopped being afraid.",
-      "ur": "آمر ایک آدمی کو قید کر سکتا ہے، اُس قوم کو نہیں جو ڈرنا چھوڑ چکی ہو۔"
-    },
-    {
-      "n": 7,
-      "dur": 6,
-      "prompt": "[Mara] in a dark hospital corridor, holding a sealed paper file to her chest, looking back over her shoulder, flickering ceiling light",
-      "speaker": "Narrator",
-      "en": "And every lie has a witness.",
-      "ur": "اور ہر جھوٹ کا ایک گواہ ہوتا ہے۔"
-    },
-    {
-      "n": 8,
-      "dur": 7,
-      "prompt": "a giant monochrome black-and-grey portrait banner of [Varek] hanging on a grey concrete government building, the banner plain charcoal around his portrait, ripped diagonally across his face and flapping in strong wind, golden sunrise breaking through clouds behind it",
-      "speaker": null,
-      "title_card": true
-    }
+    {"n": 1, "prompt": "extreme close-up of [Varek] in near darkness, only his cold eyes and scar lit by a thin blade of light",
+     "speaker": "Varek", "en": "Twenty years... and not one voice raised against me.", "ur": "بیس برس... اور میرے خلاف ایک آواز تک نہ اٹھی۔",
+     "sfx": ["boom"]},
+    {"n": 2, "dur": 2.0, "prompt": "wide shot of a foggy grey boulevard at dawn, a colossal portrait banner of [Varek] hanging from a ministry building, endless rows of soldiers in black, citizens walking with heads bowed",
+     "sfx": ["whoosh"]},
+    {"n": 3, "prompt": "[Varek] standing on a stone balcony at night, floodlights from below, looking down at the city with quiet contempt",
+     "speaker": "Varek", "en": "Do you know why? Because fear... is cheaper than bread.", "ur": "جانتے ہو کیوں؟ کیونکہ خوف... روٹی سے سستا ہے۔"},
+    {"n": 4, "type": "text", "dur": 1.6, "text": "ONE AFTERNOON.", "sfx": ["boom"]},
+    {"n": 5, "dur": 1.6, "prompt": "low angle on a wet city crossing, blinding headlights of black unmarked government SUVs rushing straight toward the camera, rain, motion blur",
+     "sfx": ["horn"], "flash": true},
+    {"n": 6, "dur": 2.4, "prompt": "close-up of a red knitted scarf lying alone on wet black asphalt, red taillights disappearing in the blurred background, rain",
+     "sfx": ["heartbeat"]},
+    {"n": 7, "type": "text", "dur": 1.6, "text": "ONE VIDEO.", "sfx": ["boom"]},
+    {"n": 8, "dur": 1.8, "prompt": "over-the-shoulder close-up of a trembling hand holding a smartphone in a dark shop doorway, the screen glowing with an upload progress bar, rain outside",
+     "sfx": ["tick"]},
+    {"n": 9, "prompt": "close-up of [Lena], tears on her face, holding a red knitted scarf to her chest, harsh white light of a police station",
+     "speaker": "Lena", "en": "They told me... my son never existed.", "ur": "انہوں نے کہا... میرا بیٹا کبھی تھا ہی نہیں۔"},
+    {"n": 10, "prompt": "huge crowd at night seen from behind, thousands of phone flashlights raised, red scarves on wrists and necks, a grey government building ahead, smoke in the air",
+     "speaker": "Crowd", "en": "Valdora belongs to its people!", "ur": "ویلڈورا عوام کا ہے!", "flash": true},
+    {"n": 11, "prompt": "[Kelm] in the back seat of a dark car, face lit by a phone screen, cold and calm",
+     "speaker": "Kelm", "en": "If they don't go home... shoot.", "ur": "اگر گھر نہ جائیں... تو گولی چلا دو۔"},
+    {"n": 12, "dur": 1.8, "prompt": "a young soldier in black riot gear slowly lowering his rifle, facing a line of unarmed students holding red scarves, a tear on his cheek, night street",
+     "sfx": ["whoosh"]},
+    {"n": 13, "prompt": "side profile of [Elias] in a narrow stone prison cell, moonlight through a small barred window falling across his face",
+     "speaker": "Elias", "en": "You can lock away a man. Not an idea.", "ur": "آدمی کو قید کیا جا سکتا ہے... سوچ کو نہیں۔"},
+    {"n": 14, "prompt": "[Mara] in a dark hospital corridor, holding a sealed paper file to her chest, looking straight into the camera, flickering ceiling light",
+     "speaker": "Mara", "en": "I know how he really died.", "ur": "مجھے معلوم ہے... وہ اصل میں کیسے مرا۔"},
+    {"n": 15, "dur": 1.6, "prompt": "a giant monochrome black-and-grey portrait banner of [Varek] ripped apart and falling from a grey concrete building, sunrise breaking through clouds behind it",
+     "sfx": ["boom"], "flash": true},
+    {"n": 16, "type": "title", "dur": 3.4, "bg": 15},
+    {"n": 17, "type": "text", "dur": 2.6, "text": "", "speaker": "Kelm", "en": "Find whoever filmed it.", "ur": "جس نے ویڈیو بنائی... اسے ڈھونڈو۔"},
+    {"n": 18, "type": "text", "dur": 2.0, "text": "PART 1: THE SPARK\nTOMORROW", "sfx": ["boom"]}
   ],
   "title_card": {
     "kicker": "ALIF LELA STUDIOS PRESENTS",
     "title": "VALDORA",
-    "subtitle": "THE DAY FEAR ENDED",
-    "tagline": "He controlled everything.\nExcept the moment his people\nstopped being afraid.",
-    "footer": "PART 1: THE SPARK — TOMORROW"
+    "subtitle": "THE DAY FEAR ENDED"
   }
 }

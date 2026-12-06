@@ -67,6 +67,8 @@ jobs:
             mkdir -p "/tmp/review/$id/images"
             cp "$d"/*_English.mp4 "$d"/*_Urdu_audio.wav "/tmp/review/$id/"
             cp "$d"/images/*.jpg "/tmp/review/$id/images/"
+            mkdir -p "/tmp/review/$id/refs" && cp "$d"/refs/*.png "/tmp/review/$id/refs/" 2>/dev/null || true
+            cp "$d"/timing.json "/tmp/review/$id/" 2>/dev/null || true
           done
           cd /tmp/review
           git init -q -b review
