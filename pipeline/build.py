@@ -113,10 +113,16 @@ def fake_image(shot):
     return img
 
 
-def make_images(ep, work, fake):
+def make_images(ep, work, fake, ep_dir):
+    locked = ep_dir / "locked" / ep["id"]
     for shot in ep["shots"]:
         out = work / "images" / f"{shot['n']:02d}.jpg"
         if out.exists():
+            continue
+        approved = locked / f"{shot['n']:02d}.jpg"
+        if approved.exists():  # an approved image is reused, never regenerated
+            log(f"image  shot {shot['n']} (locked)")
+            out.write_bytes(approved.read_bytes())
             continue
         log(f"image  shot {shot['n']}")
         img = fake_image(shot) if fake else cloudflare_image(full_prompt(ep, shot), 1000 + shot["n"])
@@ -343,7 +349,7 @@ def main():
     _, total = timeline(ep)
     log(f"Building {ep['title']} — {len(ep['shots'])} shots, {total:.0f}s")
 
-    make_images(ep, work, a.fake)
+    make_images(ep, work, a.fake, Path(a.episode).resolve().parent)
     asyncio.run(make_voices(ep, work, a.fake))
     music = make_music(ep, work, total)
 

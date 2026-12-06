@@ -2,7 +2,7 @@
   "id": "valdora_teaser",
   "series": "VALDORA: The Day Fear Ended",
   "title": "VALDORA — Official Teaser",
-  "style": "cinematic film still, vertical composition with the subject centered, photorealistic, fictional modern capital city, cold steel-blue grade with warm amber practical lights, 35mm anamorphic lens, shallow depth of field, no text, no letters, no real flags, no logos",
+  "style": "cinematic film still, vertical composition with the subject centered, photorealistic, fictional modern capital city, cold steel-blue grade with warm amber practical lights, 35mm anamorphic lens, shallow depth of field, plain unmarked surfaces",
   "characters": {
     "Varek": "man about 60, silver close-cropped hair, heavy brow, old scar on left jaw, black military uniform with gold epaulettes and a single crimson sash",
     "Kelm": "man about 45, slicked-back black hair, clean-shaven, tailored charcoal suit, small gold pin on lapel, cold half-smile",
@@ -216,7 +216,7 @@
     {
       "n": 8,
       "dur": 7,
-      "prompt": "a giant portrait banner of [Varek] hanging on a grey government building, the banner ripped diagonally across his face and flapping in strong wind, sunrise breaking through clouds behind it, dramatic sky",
+      "prompt": "a giant monochrome black-and-grey portrait banner of [Varek] hanging on a grey concrete government building, the banner plain charcoal around his portrait, ripped diagonally across his face and flapping in strong wind, golden sunrise breaking through clouds behind it",
       "speaker": null,
       "title_card": true
     }
