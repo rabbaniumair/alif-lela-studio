@@ -11,48 +11,281 @@
     "Mara": "a woman about 38, black hair tied back, white hospital coat, tired eyes, small silver pendant"
   },
   "voices": {
-    "Narrator": {"en": ["en-US-ChristopherNeural", "-8%", "-4Hz"], "ur": ["ur-PK-AsadNeural", "-6%", "-4Hz"]},
-    "Varek":    {"en": ["en-GB-RyanNeural", "-15%", "-14Hz"], "ur": ["ur-IN-SalmanNeural", "-12%", "-12Hz"]},
-    "Kelm":     {"en": ["en-GB-ThomasNeural", "-8%", "-2Hz"], "ur": ["ur-IN-SalmanNeural", "-4%", "+6Hz"]},
-    "Elias":    {"en": ["en-US-GuyNeural", "-14%", "-2Hz"], "ur": ["ur-PK-AsadNeural", "-14%", "-8Hz"]},
-    "Lena":     {"en": ["en-US-JennyNeural", "-10%", "-2Hz"], "ur": ["ur-IN-GulNeural", "-8%", "+0Hz"]},
-    "Mara":     {"en": ["en-GB-SoniaNeural", "-10%", "+0Hz"], "ur": ["ur-PK-UzmaNeural", "-8%", "+0Hz"]},
-    "Crowd":    {"en": [["en-US-GuyNeural", "+0%", "-5Hz"], ["en-US-BrianNeural", "+4%", "+4Hz"], ["en-US-JennyNeural", "+0%", "+0Hz"], ["en-GB-RyanNeural", "+6%", "-10Hz"], ["en-US-AriaNeural", "+3%", "+3Hz"]],
-                 "ur": [["ur-PK-AsadNeural", "+0%", "-5Hz"], ["ur-IN-SalmanNeural", "+4%", "+4Hz"], ["ur-PK-UzmaNeural", "+0%", "+0Hz"], ["ur-IN-GulNeural", "+6%", "-6Hz"], ["ur-PK-AsadNeural", "+8%", "+10Hz"]]}
+    "Narrator": {
+      "en": [
+        "en-US-ChristopherNeural",
+        "-2%",
+        "-4Hz"
+      ],
+      "ur": [
+        "ur-PK-AsadNeural",
+        "+0%",
+        "-4Hz"
+      ]
+    },
+    "Varek": {
+      "en": [
+        "en-GB-RyanNeural",
+        "-6%",
+        "-14Hz"
+      ],
+      "ur": [
+        "ur-IN-SalmanNeural",
+        "-4%",
+        "-12Hz"
+      ]
+    },
+    "Kelm": {
+      "en": [
+        "en-GB-ThomasNeural",
+        "-2%",
+        "-2Hz"
+      ],
+      "ur": [
+        "ur-IN-SalmanNeural",
+        "+0%",
+        "+6Hz"
+      ]
+    },
+    "Elias": {
+      "en": [
+        "en-US-GuyNeural",
+        "-6%",
+        "-2Hz"
+      ],
+      "ur": [
+        "ur-PK-AsadNeural",
+        "-4%",
+        "-8Hz"
+      ]
+    },
+    "Lena": {
+      "en": [
+        "en-US-JennyNeural",
+        "-2%",
+        "-2Hz"
+      ],
+      "ur": [
+        "ur-IN-GulNeural",
+        "+0%",
+        "+0Hz"
+      ]
+    },
+    "Mara": {
+      "en": [
+        "en-GB-SoniaNeural",
+        "-2%",
+        "+0Hz"
+      ],
+      "ur": [
+        "ur-PK-UzmaNeural",
+        "+0%",
+        "+0Hz"
+      ]
+    },
+    "Crowd": {
+      "en": [
+        [
+          "en-US-GuyNeural",
+          "+0%",
+          "-5Hz"
+        ],
+        [
+          "en-US-BrianNeural",
+          "+4%",
+          "+4Hz"
+        ],
+        [
+          "en-US-JennyNeural",
+          "+0%",
+          "+0Hz"
+        ],
+        [
+          "en-GB-RyanNeural",
+          "+6%",
+          "-10Hz"
+        ],
+        [
+          "en-US-AriaNeural",
+          "+3%",
+          "+3Hz"
+        ]
+      ],
+      "ur": [
+        [
+          "ur-PK-AsadNeural",
+          "+0%",
+          "-5Hz"
+        ],
+        [
+          "ur-IN-SalmanNeural",
+          "+4%",
+          "+4Hz"
+        ],
+        [
+          "ur-PK-UzmaNeural",
+          "+0%",
+          "+0Hz"
+        ],
+        [
+          "ur-IN-GulNeural",
+          "+6%",
+          "-6Hz"
+        ],
+        [
+          "ur-PK-AsadNeural",
+          "+8%",
+          "+10Hz"
+        ]
+      ]
+    }
   },
   "shots": [
-    {"n": 1, "prompt": "extreme close-up of [Varek] in near darkness, only his cold eyes and scar lit by a thin blade of light",
-     "speaker": "Varek", "en": "Twenty years... and not one voice raised against me.", "ur": "بیس برس... اور میرے خلاف ایک آواز تک نہ اٹھی۔",
-     "sfx": ["boom"]},
-    {"n": 2, "dur": 2.0, "prompt": "wide shot of a foggy grey boulevard at dawn, a colossal portrait banner of [Varek] hanging from a ministry building, endless rows of soldiers in black, citizens walking with heads bowed",
-     "sfx": ["whoosh"]},
-    {"n": 3, "prompt": "[Varek] standing on a stone balcony at night, floodlights from below, looking down at the city with quiet contempt",
-     "speaker": "Varek", "en": "Do you know why? Because fear... is cheaper than bread.", "ur": "جانتے ہو کیوں؟ کیونکہ خوف... روٹی سے سستا ہے۔"},
-    {"n": 4, "type": "text", "dur": 1.6, "text": "ONE AFTERNOON.", "sfx": ["boom"]},
-    {"n": 5, "dur": 1.6, "prompt": "low angle on a wet city crossing, blinding headlights of black unmarked government SUVs rushing straight toward the camera, rain, motion blur",
-     "sfx": ["horn"], "flash": true},
-    {"n": 6, "dur": 2.4, "prompt": "close-up of a red knitted scarf lying alone on wet black asphalt, red taillights disappearing in the blurred background, rain",
-     "sfx": ["heartbeat"]},
-    {"n": 7, "type": "text", "dur": 1.6, "text": "ONE VIDEO.", "sfx": ["boom"]},
-    {"n": 8, "dur": 1.8, "prompt": "over-the-shoulder close-up of a trembling hand holding a smartphone in a dark shop doorway, the screen glowing with an upload progress bar, rain outside",
-     "sfx": ["tick"]},
-    {"n": 9, "prompt": "close-up of [Lena], tears on her face, holding a red knitted scarf to her chest, harsh white light of a police station",
-     "speaker": "Lena", "en": "They told me... my son never existed.", "ur": "انہوں نے کہا... میرا بیٹا کبھی تھا ہی نہیں۔"},
-    {"n": 10, "prompt": "huge crowd at night seen from behind, thousands of phone flashlights raised, red scarves on wrists and necks, a grey government building ahead, smoke in the air",
-     "speaker": "Crowd", "en": "Valdora belongs to its people!", "ur": "ویلڈورا عوام کا ہے!", "flash": true},
-    {"n": 11, "prompt": "[Kelm] in the back seat of a dark car, face lit by a phone screen, cold and calm",
-     "speaker": "Kelm", "en": "If they don't go home... shoot.", "ur": "اگر گھر نہ جائیں... تو گولی چلا دو۔"},
-    {"n": 12, "dur": 1.8, "prompt": "a young soldier in black riot gear slowly lowering his rifle, facing a line of unarmed students holding red scarves, a tear on his cheek, night street",
-     "sfx": ["whoosh"]},
-    {"n": 13, "prompt": "side profile of [Elias] in a narrow stone prison cell, moonlight through a small barred window falling across his face",
-     "speaker": "Elias", "en": "You can lock away a man. Not an idea.", "ur": "آدمی کو قید کیا جا سکتا ہے... سوچ کو نہیں۔"},
-    {"n": 14, "prompt": "[Mara] in a dark hospital corridor, holding a sealed paper file to her chest, looking straight into the camera, flickering ceiling light",
-     "speaker": "Mara", "en": "I know how he really died.", "ur": "مجھے معلوم ہے... وہ اصل میں کیسے مرا۔"},
-    {"n": 15, "dur": 1.6, "prompt": "a giant monochrome black-and-grey portrait banner of [Varek] ripped apart and falling from a grey concrete building, sunrise breaking through clouds behind it",
-     "sfx": ["boom"], "flash": true},
-    {"n": 16, "type": "title", "dur": 3.4, "bg": 15},
-    {"n": 17, "type": "text", "dur": 2.6, "text": "", "speaker": "Kelm", "en": "Find whoever filmed it.", "ur": "جس نے ویڈیو بنائی... اسے ڈھونڈو۔"},
-    {"n": 18, "type": "text", "dur": 2.0, "text": "PART 1: THE SPARK\nTOMORROW", "sfx": ["boom"]}
+    {
+      "n": 1,
+      "prompt": "extreme close-up of [Varek] in near darkness, only his cold eyes and scar lit by a thin blade of light",
+      "speaker": "Varek",
+      "en": "Twenty years. Not one voice against me.",
+      "ur": "بیس برس... ایک آواز تک نہ اٹھی۔",
+      "sfx": [
+        "boom"
+      ]
+    },
+    {
+      "n": 2,
+      "dur": 2.0,
+      "prompt": "wide shot of a foggy grey boulevard at dawn, a colossal portrait banner of [Varek] hanging from a ministry building, endless rows of soldiers in black, citizens walking with heads bowed",
+      "sfx": [
+        "whoosh"
+      ]
+    },
+    {
+      "n": 3,
+      "prompt": "[Varek] standing on a stone balcony at night, floodlights from below, looking down at the city with quiet contempt",
+      "speaker": "Varek",
+      "en": "Why? Because fear is cheaper than bread.",
+      "ur": "کیوں؟ کیونکہ خوف روٹی سے سستا ہے۔"
+    },
+    {
+      "n": 4,
+      "type": "text",
+      "dur": 1.6,
+      "text": "ONE AFTERNOON.",
+      "sfx": [
+        "boom"
+      ]
+    },
+    {
+      "n": 5,
+      "dur": 1.6,
+      "prompt": "low angle on a wet city crossing, blinding headlights of black unmarked government SUVs rushing straight toward the camera, rain, motion blur",
+      "sfx": [
+        "horn"
+      ],
+      "flash": true
+    },
+    {
+      "n": 6,
+      "dur": 2.4,
+      "prompt": "close-up of a red knitted scarf lying alone on wet black asphalt, red taillights disappearing in the blurred background, rain",
+      "sfx": [
+        "heartbeat"
+      ]
+    },
+    {
+      "n": 7,
+      "type": "text",
+      "dur": 1.6,
+      "text": "ONE VIDEO.",
+      "sfx": [
+        "boom"
+      ]
+    },
+    {
+      "n": 8,
+      "dur": 1.8,
+      "prompt": "over-the-shoulder close-up of a trembling hand holding a smartphone in a dark shop doorway, the screen glowing with an upload progress bar, rain outside",
+      "sfx": [
+        "tick"
+      ]
+    },
+    {
+      "n": 9,
+      "prompt": "close-up of [Lena], tears on her face, holding a red knitted scarf to her chest, harsh white light of a police station",
+      "speaker": "Lena",
+      "en": "They told me my son never existed.",
+      "ur": "کہتے ہیں... میرا بیٹا کبھی تھا ہی نہیں۔"
+    },
+    {
+      "n": 10,
+      "prompt": "huge crowd at night seen from behind, thousands of phone flashlights raised, red scarves on wrists and necks, a grey government building ahead, smoke drifting in the air, clean frame",
+      "speaker": "Crowd",
+      "en": "Valdora belongs to its people!",
+      "ur": "ویلڈورا عوام کا ہے!",
+      "flash": true
+    },
+    {
+      "n": 11,
+      "prompt": "[Kelm] in the back seat of a dark car, face lit by a phone screen, cold and calm",
+      "speaker": "Kelm",
+      "en": "If they don't go home, shoot.",
+      "ur": "گھر نہ جائیں تو گولی چلا دو۔"
+    },
+    {
+      "n": 12,
+      "dur": 1.8,
+      "prompt": "a young soldier in black riot gear slowly lowering his rifle, facing a line of unarmed students holding red scarves, a tear on his cheek, night street",
+      "sfx": [
+        "whoosh"
+      ]
+    },
+    {
+      "n": 13,
+      "prompt": "side profile of [Elias] in a narrow stone prison cell, moonlight through a small barred window falling across his face",
+      "speaker": "Elias",
+      "en": "You can jail a man. Not an idea.",
+      "ur": "آدمی قید ہو سکتا ہے، سوچ نہیں۔"
+    },
+    {
+      "n": 14,
+      "prompt": "[Mara] in a dark hospital corridor, holding a sealed paper file to her chest, looking straight into the camera, flickering ceiling light",
+      "speaker": "Mara",
+      "en": "I know how he really died.",
+      "ur": "میں جانتی ہوں وہ کیسے مرا۔"
+    },
+    {
+      "n": 15,
+      "dur": 1.6,
+      "prompt": "a colossal fabric propaganda banner printed with a black-and-grey portrait of @Varek, torn in half and falling from a grey concrete building, ropes snapping, golden sunrise breaking through clouds behind it, wide shot",
+      "sfx": [
+        "boom"
+      ],
+      "flash": true
+    },
+    {
+      "n": 16,
+      "type": "title",
+      "dur": 3.4,
+      "bg": 15
+    },
+    {
+      "n": 17,
+      "type": "text",
+      "dur": 1.8,
+      "text": "",
+      "speaker": "Kelm",
+      "en": "Find who filmed it.",
+      "ur": "ویڈیو بنانے والے کو ڈھونڈو۔"
+    },
+    {
+      "n": 18,
+      "type": "text",
+      "dur": 2.0,
+      "text": "PART 1: THE SPARK\nTOMORROW",
+      "sfx": [
+        "boom"
+      ]
+    }
   ],
   "title_card": {
     "kicker": "ALIF LELA STUDIOS PRESENTS",

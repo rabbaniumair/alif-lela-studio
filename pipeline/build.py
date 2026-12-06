@@ -33,7 +33,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
 W, H, FPS = 1080, 1920, 30
-LEAD, TAIL = 0.3, 0.55          # silence before / after a spoken line
+LEAD, TAIL = 0.2, 0.35          # silence before / after a spoken line
 LANGS = ("en", "ur")
 ROOT = Path(__file__).resolve().parent.parent
 CF_MODEL = os.environ.get("CF_MODEL", "@cf/black-forest-labs/flux-2-klein-4b")
@@ -124,6 +124,7 @@ def title_card(ep, bg, dst):
 
 # ================================================================ images
 NAME = re.compile(r"\[(\w+)\]")
+FACE = re.compile(r"@(\w+)")   # @Name: use the portrait only (e.g. a face printed on a banner)
 
 
 def to_vertical(img):
@@ -184,7 +185,7 @@ def fake_image(label, seed, size=(W, H)):
 def make_refs(ep, ep_dir, work, fake):
     """One portrait per character, reused for every shot (and every episode)."""
     refs = {}
-    used = {m for s in ep["shots"] for m in NAME.findall(s.get("prompt", ""))}
+    used = {m for s in ep["shots"] for m in NAME.findall(s.get("prompt", "")) + FACE.findall(s.get("prompt", ""))}
     for name in sorted(used):
         locked = ep_dir / "refs" / f"{name}.png"
         out = work / "refs" / f"{name}.png"
@@ -215,11 +216,12 @@ def make_images(ep, ep_dir, work, refs, fake):
             log(f"image  shot {shot['n']} (locked)")
             out.write_bytes(locked.read_bytes())
             continue
-        names = list(dict.fromkeys(NAME.findall(shot["prompt"])))[:4]
+        names = list(dict.fromkeys(NAME.findall(shot["prompt"]) + FACE.findall(shot["prompt"])))[:4]
         prompt = shot["prompt"]
         for i, name in enumerate(names):
             prompt = prompt.replace(f"[{name}]", f"{ep['characters'][name]} "
                                                  f"(exactly the same person and face as in reference image {i})")
+            prompt = prompt.replace(f"@{name}", f"the face from reference image {i}")
         prompt = f"{prompt}. {ep['style']}"
         log(f"image  shot {shot['n']}" + (f" with {', '.join(names)}" if names else ""))
         img = fake_image(f"SHOT {shot['n']}", shot["n"]) if fake else \
