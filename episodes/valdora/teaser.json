@@ -1,0 +1,52 @@
+{
+  "id": "valdora_teaser",
+  "series": "VALDORA: The Day Fear Ended",
+  "title": "VALDORA — Official Teaser",
+  "style": "cinematic film still, vertical composition with the subject centered, photorealistic, fictional modern capital city, cold steel-blue grade with warm amber practical lights, 35mm anamorphic lens, shallow depth of field, no text, no letters, no real flags, no logos",
+  "characters": {
+    "Varek": "man about 60, silver close-cropped hair, heavy brow, old scar on left jaw, black military uniform with gold epaulettes and a single crimson sash",
+    "Kelm": "man about 45, slicked-back black hair, clean-shaven, tailored charcoal suit, small gold pin on lapel, cold half-smile",
+    "Elias": "thin man in his 50s, short grey beard, round wire glasses, faded grey prison shirt",
+    "Noah": "young man of 19, curly brown hair, olive university jacket, red knitted scarf, canvas shoulder bag",
+    "Lena": "woman in her late 40s, dark hair in a loose bun, grey cardigan, reading glasses on a cord",
+    "Mara": "woman about 38, black hair tied back, white hospital coat, tired eyes, small silver pendant",
+    "Thale": "bald man in his late 50s, thick grey moustache, olive general's uniform heavy with medals"
+  },
+  "voices": {
+    "Narrator": {"en": ["en-US-ChristopherNeural", "-5%", "+0Hz"], "ur": ["ur-PK-AsadNeural", "+0%", "+0Hz"]},
+    "Varek":    {"en": ["en-GB-RyanNeural", "-12%", "-12Hz"], "ur": ["ur-IN-SalmanNeural", "-10%", "-12Hz"]},
+    "Kelm":     {"en": ["en-GB-ThomasNeural", "+0%", "+0Hz"], "ur": ["ur-IN-SalmanNeural", "+5%", "+6Hz"]},
+    "Elias":    {"en": ["en-US-GuyNeural", "-10%", "+0Hz"], "ur": ["ur-PK-AsadNeural", "-12%", "-8Hz"]},
+    "Noah":     {"en": ["en-US-BrianNeural", "+5%", "+0Hz"], "ur": ["ur-PK-AsadNeural", "+8%", "+15Hz"]},
+    "Lena":     {"en": ["en-US-JennyNeural", "+0%", "+0Hz"], "ur": ["ur-IN-GulNeural", "+0%", "+0Hz"]},
+    "Mara":     {"en": ["en-GB-SoniaNeural", "+0%", "+0Hz"], "ur": ["ur-PK-UzmaNeural", "+0%", "+0Hz"]},
+    "Anchor":   {"en": ["en-US-AriaNeural", "+0%", "+0Hz"], "ur": ["ur-PK-UzmaNeural", "+0%", "+0Hz"]},
+    "Crowd":    {"en": [["en-US-GuyNeural", "+5%", "-5Hz"], ["en-US-BrianNeural", "+8%", "+4Hz"], ["en-US-JennyNeural", "+5%", "+0Hz"], ["en-GB-RyanNeural", "+10%", "-10Hz"]],
+                 "ur": [["ur-PK-AsadNeural", "+5%", "-5Hz"], ["ur-IN-SalmanNeural", "+8%", "+4Hz"], ["ur-PK-UzmaNeural", "+5%", "+0Hz"], ["ur-IN-GulNeural", "+10%", "-6Hz"]]}
+  },
+  "shots": [
+    {"n": 1, "dur": 8, "prompt": "capital city at dawn in thick fog, a huge portrait banner of [Varek] hanging from a grey ministry building over a wide boulevard, rows of soldiers in black uniforms, citizens walking with heads down",
+     "speaker": "Narrator", "en": "In Valdora, one man owned everything.", "ur": "ویلڈورا میں ہر چیز ایک ہی شخص کی تھی۔"},
+    {"n": 2, "dur": 8, "prompt": "[Varek] standing on a stone balcony at night, floodlights lighting his face from below, looking down at the city with contempt",
+     "speaker": "Varek", "en": "Fear is cheaper than bread.", "ur": "خوف روٹی سے سستا ہے۔"},
+    {"n": 3, "dur": 8, "prompt": "a convoy of black government SUVs with flashing blue lights tearing through a rainy city street at night, frightened people pressed back against the walls",
+     "speaker": "Narrator", "en": "The courts. The army. The news.", "ur": "عدالتیں۔ فوج۔ خبریں۔"},
+    {"n": 4, "dur": 7, "prompt": "close-up of a red knitted scarf lying on wet black asphalt, red taillights of cars speeding away in the blurred background, rain",
+     "speaker": "Narrator", "en": "Until one ordinary afternoon...", "ur": "یہاں تک کہ ایک عام سی دوپہر..."},
+    {"n": 5, "dur": 8, "prompt": "huge crowd at night seen from behind, thousands of phone flashlights raised in the air, red scarves on wrists and necks, a grey government building ahead",
+     "speaker": "Crowd", "en": "Valdora belongs to its people!", "ur": "ویلڈورا اپنے عوام کا ہے!"},
+    {"n": 6, "dur": 8, "prompt": "[Elias] in a narrow prison cell, seen from behind, standing at a small barred window, moonlight on the side of his face",
+     "speaker": "Elias", "en": "A dictator can imprison a man. Not a nation that has stopped being afraid.", "ur": "آمر ایک آدمی کو قید کر سکتا ہے، اُس قوم کو نہیں جو ڈرنا چھوڑ چکی ہو۔"},
+    {"n": 7, "dur": 6, "prompt": "[Mara] in a dark hospital corridor, holding a sealed paper file to her chest, looking back over her shoulder, flickering ceiling light",
+     "speaker": "Narrator", "en": "And every lie has a witness.", "ur": "اور ہر جھوٹ کا ایک گواہ ہوتا ہے۔"},
+    {"n": 8, "dur": 7, "prompt": "a giant portrait banner torn at one corner and flapping in strong wind on a grey building, sunrise breaking through clouds behind it, no face visible, dramatic sky",
+     "speaker": null, "title_card": true}
+  ],
+  "title_card": {
+    "kicker": "ALIF LELA STUDIOS PRESENTS",
+    "title": "VALDORA",
+    "subtitle": "THE DAY FEAR ENDED",
+    "tagline": "He controlled everything.\nExcept the moment his people\nstopped being afraid.",
+    "footer": "PART 1: THE SPARK — TOMORROW"
+  }
+}
