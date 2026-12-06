@@ -86,12 +86,14 @@ def cloudflare_image(prompt, seed):
     url = f"https://api.cloudflare.com/client/v4/accounts/{acc}/ai/run/{CF_MODEL}"
     for attempt in range(4):
         r = requests.post(url, headers={"Authorization": f"Bearer {tok}"},
-                          json={"prompt": prompt, "steps": 8, "seed": seed}, timeout=120)
+                          json={"prompt": prompt, "steps": 8}, timeout=120)
         if r.ok:
             data = r.json()["result"]["image"]
             from io import BytesIO
             return Image.open(BytesIO(base64.b64decode(data)))
         log(f"  image attempt {attempt + 1} failed: {r.status_code} {r.text[:200]}")
+        if 400 <= r.status_code < 500 and r.status_code != 429:
+            break  # a bad request will not succeed on retry
         time.sleep(5 * (attempt + 1))
     raise RuntimeError("Cloudflare image generation failed")
 
