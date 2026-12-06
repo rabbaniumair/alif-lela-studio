@@ -146,21 +146,25 @@ def cf_generate(prompt, width, height, refs=()):
             "secrets, or run with Test mode ticked.")
         sys.exit(1)
     url = f"https://api.cloudflare.com/client/v4/accounts/{acc}/ai/run/{CF_MODEL}"
-    files = {"prompt": (None, prompt), "width": (None, str(width)), "height": (None, str(height))}
-    for i, ref in enumerate(refs):
-        buf = io.BytesIO()
-        Image.open(ref).convert("RGB").resize((496, 496)).save(buf, "PNG")
-        files[f"input_image_{i}"] = (f"ref{i}.png", buf.getvalue(), "image/png")
-    for attempt in range(4):
+    softeners = ["", ", calm composed expression", ", tasteful cinematic still, peaceful mood",
+                 ", film poster style, neutral expression", ", soft natural light, documentary style"]
+    for attempt in range(len(softeners)):
+        files = {"prompt": (None, prompt + softeners[attempt]),
+                 "width": (None, str(width)), "height": (None, str(height))}
+        for i, ref in enumerate(refs):
+            buf = io.BytesIO()
+            Image.open(ref).convert("RGB").resize((496, 496)).save(buf, "PNG")
+            files[f"input_image_{i}"] = (f"ref{i}.png", buf.getvalue(), "image/png")
         r = requests.post(url, headers={"Authorization": f"Bearer {tok}"}, files=files, timeout=180)
         if r.ok:
             data = r.json()
             img = (data.get("result") or {}).get("image") or data.get("image")
             return Image.open(io.BytesIO(base64.b64decode(img)))
         log(f"  image attempt {attempt + 1} failed: {r.status_code} {r.text[:300]}")
-        if 400 <= r.status_code < 500 and r.status_code != 429:
+        flagged = "3030" in r.text or "flagged" in r.text
+        if 400 <= r.status_code < 500 and r.status_code != 429 and not flagged:
             break
-        time.sleep(6 * (attempt + 1))
+        time.sleep(2 if flagged else 6 * (attempt + 1))
     raise RuntimeError("Cloudflare image generation failed")
 
 
